@@ -97,7 +97,13 @@ msgstr "Vertaalde tekst wordt hier getoond"
 msgid "Copy"
 msgstr "Kopiëren"
 
-#: src/qml/Main.qml:291
+#: src/qml/Main.qml:273
+#, kde-format
+msgctxt "@label Accessible name of the source text editor"
+msgid "Text to translate"
+msgstr "Te vertalen tekst"
+
+#: src/qml/Main.qml:292
 #, kde-format
 msgid "Enter text to translate"
 msgstr "Voer hier de te vertalen tekst in"

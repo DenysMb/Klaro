@@ -270,6 +270,7 @@ Kirigami.ApplicationWindow {
                     wrapMode: TextEdit.Wrap
                     background: null
                     opacity: text === "" ? 0.6 : 1.0
+                    Accessible.name: i18nc("@label Accessible name of the source text editor", "Text to translate")
 
                     Keys.onReturnPressed: {
                         if (event.modifiers === Qt.ShiftModifier) {

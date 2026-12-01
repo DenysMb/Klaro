@@ -96,7 +96,13 @@ msgstr "הטקסט המתורגם יופיע כאן"
 msgid "Copy"
 msgstr "העתקה"
 
-#: src/qml/Main.qml:291
+#: src/qml/Main.qml:273
+#, kde-format
+msgctxt "@label Accessible name of the source text editor"
+msgid "Text to translate"
+msgstr "טקסט לתרגום"
+
+#: src/qml/Main.qml:292
 #, kde-format
 msgid "Enter text to translate"
 msgstr "נא למלא טקסט לתרגום"
